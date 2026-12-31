@@ -174,3 +174,25 @@ db/postgres_rls.sql              tables, non-superuser role, forced RLS
 tests/                           crisis gate, streaks, shrink, encryption, delete, isolation
 run.sh                           ./run.sh  or  ./run.sh test
 ```
+
+---
+
+## Portfolio summary
+
+**Hinga** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **AI & Automation**.
+
+A mindfulness, journaling, and habit desk. A safety check runs before any reflection, script, or habit note.
+
+- **Portfolio status:** Prototype
+- **Live demo:** None published yet
+- **Portfolio tags:** Python, LangGraph, FastAPI
+
+## Tech stack
+
+- Python
+- LangGraph
+- FastAPI
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
